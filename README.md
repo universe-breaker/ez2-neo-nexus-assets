@@ -11,3 +11,4 @@ Current File types used:
 - bsp
 - cfg
 - mdl
+- nut
